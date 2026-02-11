@@ -40,20 +40,33 @@ This application solves a fundamental web development challenge: directing diffe
 
 # 🏗️ Architecture Highlights
 text
+
 ├── Role-Based Access Control
+
 │   ├── Roles table with slug identifiers
+
 │   ├── User-role relationship (belongsTo/hasMany)
+
 │   └── Middleware that checks before controller execution
+
 │
 ├── Clean Controller Separation
+
 │   ├── Admin namespace for admin-specific logic
-│   ├── User namespace for user-specific logic  
+
+│   ├── User namespace for user-specific logic 
+
 │   └── Single DashboardController handling redirects
+
 │
 └── Maintainable View Structure
+
     ├── Admin views isolated in /admin directory
+    
     ├── User views isolated in /user directory
+    
     └── Shared layout with conditional navigation
+    
 
 # 💻 Technical Stack
 Component	Technology
