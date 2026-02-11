@@ -37,24 +37,6 @@ This application solves a fundamental web development challenge: directing diffe
 - 403 forbidden responses for unauthorized attempts
 
 - Clean URL structure with /admin and /user prefixes
-
-# 🏗️ Architecture Highlights
-┌─────────────────────────────────────────────────────────┐
-│                    Laravel Application                  │
-├─────────────────────────────────────────────────────────┤
-│                                                         │
-│  ┌─────────────┐    ┌──────────────┐    ┌───────────┐  │
-│  │   Routes    │───▶│  Middleware  │───▶│Controller │  │
-│  │   web.php   │    │RoleMiddleware│    │           │  │
-│  └─────────────┘    └──────────────┘    └───────────┘  │
-│                           │                            │
-│                           ▼                            │
-│  ┌─────────────┐    ┌──────────────┐    ┌───────────┐  │
-│  │    Views    │◀───│   Models     │◀───│Database   │  │
-│  │dashboard.blade│   │User, Role    │    │MySQL      │  │
-│  └─────────────┘    └──────────────┘    └───────────┘  │
-│                                                         │
-└─────────────────────────────────────────────────────────┘
     
 
 # 💻 Technical Stack
